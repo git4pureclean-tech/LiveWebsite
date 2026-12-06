@@ -1,25 +1,76 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://purecleancarpet.ca/</loc>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/commercial-carpet-extraction.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/room-after.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/room-before.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/field-carpet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/upholstery.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/rug.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/commercial.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/field-hall.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://purecleancarpet.ca/services/</loc>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/field-carpet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/upholstery.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/rug.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/commercial.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://purecleancarpet.ca/services/carpet-cleaning/</loc>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/field-carpet.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://purecleancarpet.ca/services/commercial-carpet-cleaning/</loc>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/commercial.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://purecleancarpet.ca/services/area-rug-cleaning/</loc>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/rug.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://purecleancarpet.ca/services/upholstery-cleaning/</loc>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/upholstery.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://purecleancarpet.ca/about-us/</loc>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/projects/office-cleaning-equipment.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://purecleancarpet.ca/service-areas/</loc>
@@ -29,11 +80,38 @@
   </url>
   <url>
     <loc>https://purecleancarpet.ca/our-work/</loc>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/field-hall.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/field-living.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/field-office.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/field-rug.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/field-carpet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/projects/office-cleaning-equipment.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/projects/carpeted-stairs.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/projects/carpeted-hallway.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://purecleancarpet.ca/guides/</loc>
   </url>
   <url>
     <loc>https://purecleancarpet.ca/guides/diy-or-professional-carpet-cleaning/</loc>
+    <image:image>
+      <image:loc>https://purecleancarpet.ca/assets/field-carpet.webp</image:loc>
+    </image:image>
   </url>
 </urlset>
