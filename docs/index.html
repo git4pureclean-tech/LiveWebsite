@@ -23,6 +23,35 @@
     <meta name="theme-color" content="#123950" />
     <link rel="preload" href="assets/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="assets/style.css?v=hero-edge-opt-in" />
+    <style>
+      .hero #hero-heading > span:not(.hero-intro) {
+        display: inline-block;
+        font-family: var(--body);
+        font-size: 1rem;
+        line-height: 1.25;
+        letter-spacing: normal;
+        vertical-align: top;
+      }
+      .hero #hero-heading > span:first-child {
+        margin-right: 0.25em;
+      }
+      .hero #hero-heading {
+        display: grid;
+        grid-template-columns: max-content minmax(0, 1fr);
+        width: min(100%, 9em);
+        font-size: clamp(2.65rem, 5.8vw, 5.5rem);
+        line-height: 1;
+      }
+      .hero #hero-heading .hero-intro {
+        grid-column: 1 / -1;
+        max-width: none;
+        margin-top: 0.18em;
+        font: inherit;
+        line-height: 0.98;
+        letter-spacing: inherit;
+        text-wrap: balance;
+      }
+    </style>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -190,9 +219,10 @@
         <div class="wrap hero-grid">
           <p class="eyebrow">North York &amp; the GTA</p>
           <h1 id="hero-heading">
-            <span>A deeper</span>
-            <span>clean</span>
-            <span class="hero-intro">for carpets, rugs and upholstery in homes and businesses.</span>
+            <span>Carpet</span><span>cleaning.</span
+            ><span class="hero-intro"
+              >A deeper clean for carpets, rugs and upholstery in homes and businesses.</span
+            >
           </h1>
           <div class="contact-actions">
             <a class="button" href="tel:+16478038776" data-analytics="homepage-hero-call-now-647-803-8776"
