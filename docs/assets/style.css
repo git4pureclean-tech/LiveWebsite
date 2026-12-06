@@ -723,6 +723,14 @@ details p {
   height: clamp(240px, 24vw, 400px);
   object-fit: cover;
 }
+.interior-lead .service-hero-photo {
+  width: auto;
+  height: auto;
+  max-height: min(680px, 72vh);
+  aspect-ratio: auto;
+  object-fit: contain;
+  justify-self: center;
+}
 .interior-lead .button {
   margin-top: 24px;
 }
